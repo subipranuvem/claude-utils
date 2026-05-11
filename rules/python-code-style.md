@@ -64,6 +64,7 @@ return exporters[type](data)
 - Technical constraint or workaround with reason (e.g. "we need this flag in the connection string, otherwise date fields aren't parsed correctly")
 - Chosen trade-off
 - Reference to relevant issue/external context
+
 **Don't comment:**
 - What the code does (`# increment i` above `i += 1`)
 - Obvious headers (`# imports`, `# main`)
